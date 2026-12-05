@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deepakbommisetty.netlify.app/sitemap.xml

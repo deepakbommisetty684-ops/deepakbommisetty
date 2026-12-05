@@ -194,6 +194,20 @@ nav {
     align-items: center;
     font-size: 100px;
     box-shadow: 0 0 40px #38bdf844;
+    overflow: hidden;
+    position: relative;
+}
+
+.profile img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 15%;
+    transform: scale(1.5);
+    transform-origin: 47% 40%;
+    z-index: 1;
 }
 
 /* GENERAL SECTIONS */
@@ -507,7 +521,8 @@ building innovative solutions to real-world problems.
 </div>
 
 <div class="profile">
-👨‍💻
+<img src="profile.jpg" alt="Deepak Bommisetty" onerror="this.remove()">
+<span class="profile-fallback" aria-hidden="true">👨‍💻</span>
 </div>
 
 </div>
